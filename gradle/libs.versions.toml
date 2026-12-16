@@ -1,5 +1,5 @@
 [versions]
-axionRelease = "1.21.4"
+axionRelease = "1.21.5"
 groovy = "4.0.33"
 rundeckCore = "7.0.0-alpha1-20261211"
 spock = "2.4-groovy-4.0"
